@@ -18,14 +18,3 @@ cargo run -p hello_world   # run one crate
 cargo test -p guessing_game  # test one crate
 ```
 
-## Git setup
-
-```sh
-echo "# learning_rust" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/nakulbh/learning_rust.git
-git push -u origin main
-```
