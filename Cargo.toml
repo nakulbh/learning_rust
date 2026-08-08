@@ -2,5 +2,7 @@
 members = [
     "crates/hello_world",
     "crates/guessing_game",
+    "crates/common_programming_concepts",
+    "crates/terminal",
 ]
 resolver = "2"
