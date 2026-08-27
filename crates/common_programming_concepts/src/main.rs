@@ -17,7 +17,7 @@ fn main() {
     let spaces = spaces.len();
     println!("The spaces are {spaces}");
 
-    //invalid on mut
+    // invalid on mut
     //    let mut spaces = "   ";
     //spaces = spaces.len();
 }

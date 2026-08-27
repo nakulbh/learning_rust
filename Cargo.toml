@@ -3,6 +3,6 @@ members = [
     "crates/hello_world",
     "crates/guessing_game",
     "crates/common_programming_concepts",
-    "crates/terminal",
+    "crates/terminal", "crates/my_library", "crates/lru_cache",
 ]
 resolver = "2"
