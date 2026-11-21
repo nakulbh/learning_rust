@@ -4,5 +4,6 @@ members = [
     "crates/guessing_game",
     "crates/common_programming_concepts",
     "crates/terminal", "crates/my_library", "crates/lru_cache",
+    "crates/where_do_i_keep_my_keys", "crates/learning_threads",
 ]
 resolver = "2"
